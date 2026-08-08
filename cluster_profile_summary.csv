@@ -1,0 +1,5 @@
+cluster,n_users,sessions_per_week,avg_session_duration_min,daily_active_minutes,feature_clicks_per_session,notifications_opened_per_week,in_app_search_count,pages_viewed_per_session,crash_events_last_30_days,support_tickets_raised,days_since_last_login,ads_clicked_last_30_days,content_downloads,social_shares,rating_given,churn_risk_score,engagement_score,account_age_days
+0,15309,8.074,13.319,44.823,12.002,4.985,4.024,13.53,0.146,0.0,22.331,5.946,2.994,2.015,3.7,0.216,64.758,607.716
+1,11623,7.933,13.072,45.233,12.04,4.973,3.988,13.47,1.302,0.045,22.032,6.021,3.01,1.994,3.659,0.58,65.028,600.802
+2,8392,8.024,13.206,45.114,11.959,5.011,4.001,13.458,0.299,1.11,22.016,6.01,2.991,2.011,3.67,0.499,64.841,599.625
+3,14676,7.961,13.003,45.496,12.037,5.019,3.981,13.417,0.0,0.0,21.751,6.02,3.011,1.988,3.64,0.736,65.118,604.426
